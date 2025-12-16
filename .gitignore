@@ -1,0 +1,8 @@
+/backend/__pycache__
+.env
+/frontend/node_modules
+
+# Benchmark results (generated)
+/results/
+/__pycache__
+*.pyc

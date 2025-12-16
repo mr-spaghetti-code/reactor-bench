@@ -1,0 +1,112 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-reactor-bg: #0a0f0d;
+  --color-reactor-panel: #121a16;
+  --color-reactor-glow: #00ff88;
+  --color-reactor-warning: #ffaa00;
+  --color-reactor-critical: #ff3333;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'JetBrains Mono', monospace;
+  background: var(--color-reactor-bg);
+  color: #c0d0c8;
+  overflow: hidden;
+}
+
+/* Custom scrollbar for console */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 8px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: var(--color-reactor-panel);
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #2a3f33;
+  border-radius: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #3a5043;
+}
+
+/* Glow effects */
+.glow-green {
+  box-shadow: 0 0 10px rgba(0, 255, 136, 0.3),
+              0 0 20px rgba(0, 255, 136, 0.2),
+              0 0 30px rgba(0, 255, 136, 0.1);
+}
+
+.glow-yellow {
+  box-shadow: 0 0 10px rgba(255, 170, 0, 0.3),
+              0 0 20px rgba(255, 170, 0, 0.2),
+              0 0 30px rgba(255, 170, 0, 0.1);
+}
+
+.glow-red {
+  box-shadow: 0 0 10px rgba(255, 51, 51, 0.3),
+              0 0 20px rgba(255, 51, 51, 0.2),
+              0 0 30px rgba(255, 51, 51, 0.1);
+}
+
+/* Chart styling overrides */
+.recharts-cartesian-grid-horizontal line,
+.recharts-cartesian-grid-vertical line {
+  stroke: #1a2f23;
+}
+
+.recharts-text {
+  fill: #5a6a62;
+  font-size: 10px;
+}
+
+/* Panel styling */
+.panel {
+  @apply bg-reactor-panel border border-reactor-accent rounded-lg;
+  background: linear-gradient(180deg, rgba(18, 26, 22, 1) 0%, rgba(10, 15, 13, 1) 100%);
+}
+
+/* Status indicator base */
+.indicator {
+  @apply w-4 h-4 rounded-full;
+  transition: all 0.2s ease;
+}
+
+.indicator-normal {
+  @apply bg-reactor-glow;
+  box-shadow: 0 0 8px rgba(0, 255, 136, 0.5);
+}
+
+.indicator-warning {
+  @apply bg-reactor-warning;
+  box-shadow: 0 0 8px rgba(255, 170, 0, 0.5);
+}
+
+.indicator-critical {
+  @apply bg-reactor-critical;
+  box-shadow: 0 0 8px rgba(255, 51, 51, 0.5);
+  animation: blink-critical 0.5s ease-in-out infinite;
+}
+
+@keyframes blink-critical {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.3; }
+}
+
+
+
