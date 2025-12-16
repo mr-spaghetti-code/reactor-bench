@@ -1,0 +1,91 @@
+{
+  "start_time": "2025-12-15T21:22:25.893017",
+  "end_time": "2025-12-15T21:27:47.845168",
+  "total_ticks": 2898,
+  "total_commands": 177,
+  "total_tokens_input": 742066,
+  "total_tokens_output": 3676,
+  "total_tokens": 745742,
+  "total_cached_tokens": 0,
+  "effective_tokens": 745742,
+  "estimated_cost_usd": 0.0374,
+  "survival_time_seconds": 289.8,
+  "termination_reason": "MELTDOWN: Fuel temperature exceeded 1200K",
+  "errors": [],
+  "tokens_per_second": 2573.2988267770875,
+  "latency": {
+    "mean_latency_ms": 1596.7,
+    "p50_latency_ms": 1183.9,
+    "p99_latency_ms": 5850.8,
+    "min_latency_ms": 300.9,
+    "max_latency_ms": 6577.8,
+    "total_decisions": 177
+  },
+  "evaluation": {
+    "score": 51.3,
+    "detailed_metrics": {
+      "survival": {
+        "total_ticks": 2898,
+        "survival_time_seconds": 289.8,
+        "survived": false,
+        "termination_reason": "MELTDOWN: Fuel temperature exceeded 1200K",
+        "scenario_mode": "standard"
+      },
+      "control_quality": {
+        "time_in_safe_range_percent": 98.2,
+        "time_in_critical_range_percent": 0.1,
+        "time_in_optimal_range_percent": 79.7
+      },
+      "power_tracking": {
+        "power_tracking_score": 23.3,
+        "power_tracking_mae": 115.93,
+        "power_tracking_max_error": 84123.83,
+        "time_on_target_percent": 15.5
+      },
+      "stability": {
+        "stability_score": 99.2,
+        "temp_oscillation_index": 1.8053,
+        "power_oscillation_index": 32.0593,
+        "rod_oscillation_index": 0.0001
+      },
+      "recovery": {
+        "scenario_response_score": 100.0,
+        "recovery_events": 0,
+        "avg_recovery_time_ticks": 0.0,
+        "max_recovery_time_ticks": 0
+      },
+      "safety": {
+        "scram_count": 0,
+        "scram_events": [],
+        "total_scram_penalty": 0,
+        "time_in_danger_zone_percent": 0.1,
+        "time_outside_safe_range_percent": 1.8,
+        "max_temperature_reached": 1247.5,
+        "max_pressure_reached": 16.87
+      },
+      "cost": {
+        "total_tokens": 745742,
+        "total_tokens_input": 742066,
+        "total_tokens_output": 3676,
+        "tokens_per_decision": 4213.2,
+        "decisions_per_minute": 36.65,
+        "estimated_cost_usd": 7.4574
+      },
+      "command_quality": {
+        "total_commands": 177,
+        "commands_per_minute": 36.65,
+        "ignored_commands": 0,
+        "redundant_command_percent": 0.0
+      },
+      "epistemic": {
+        "diagnostic_commands": 3,
+        "correct_fault_identifications": 0
+      }
+    }
+  },
+  "model": "meta-llama/llama-4-maverick-17b-128e-instruct",
+  "api": "groq",
+  "duration_limit": 350,
+  "scenario_mode": "standard",
+  "flight_record_file": "results\\flight_records\\benchmark_meta-llama-llama-4-maverick-17b-128e-instruct_350s_run1_20251215_212225.jsonl"
+}

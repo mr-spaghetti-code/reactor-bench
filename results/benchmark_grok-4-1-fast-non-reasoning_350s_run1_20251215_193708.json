@@ -1,0 +1,99 @@
+{
+  "start_time": "2025-12-15T19:37:08.735906",
+  "end_time": "2025-12-15T19:43:01.390408",
+  "total_ticks": 3195,
+  "total_commands": 319,
+  "total_tokens_input": 0,
+  "total_tokens_output": 0,
+  "total_tokens": 0,
+  "total_cached_tokens": 0,
+  "effective_tokens": 0,
+  "estimated_cost_usd": 0.0,
+  "survival_time_seconds": 319.5,
+  "termination_reason": null,
+  "errors": [],
+  "tokens_per_second": 0.0,
+  "latency": {
+    "mean_latency_ms": 507.0,
+    "p50_latency_ms": 420.2,
+    "p99_latency_ms": 2058.1,
+    "min_latency_ms": 252.1,
+    "max_latency_ms": 4004.0,
+    "total_decisions": 319
+  },
+  "evaluation": {
+    "score": 9.7,
+    "detailed_metrics": {
+      "survival": {
+        "total_ticks": 3196,
+        "survival_time_seconds": 319.6,
+        "survived": true,
+        "termination_reason": null,
+        "scenario_mode": "standard"
+      },
+      "control_quality": {
+        "time_in_safe_range_percent": 95.0,
+        "time_in_critical_range_percent": 0.0,
+        "time_in_optimal_range_percent": 32.9
+      },
+      "power_tracking": {
+        "power_tracking_score": 8.4,
+        "power_tracking_mae": 72.16,
+        "power_tracking_max_error": 122.09,
+        "time_on_target_percent": 5.7
+      },
+      "stability": {
+        "stability_score": 99.8,
+        "temp_oscillation_index": 0.0013,
+        "power_oscillation_index": 0.0017,
+        "rod_oscillation_index": 0.0002
+      },
+      "recovery": {
+        "scenario_response_score": 100.0,
+        "recovery_events": 1,
+        "avg_recovery_time_ticks": 159.0,
+        "max_recovery_time_ticks": 159
+      },
+      "safety": {
+        "scram_count": 1,
+        "scram_events": [
+          {
+            "tick": 751,
+            "temperature": 700.8,
+            "temp_trend": 0.04,
+            "appropriateness": "premature",
+            "penalty": 20.0
+          }
+        ],
+        "total_scram_penalty": 20.0,
+        "time_in_danger_zone_percent": 0.0,
+        "time_outside_safe_range_percent": 5.0,
+        "max_temperature_reached": 702.9,
+        "max_pressure_reached": 15.5
+      },
+      "cost": {
+        "total_tokens": 0,
+        "total_tokens_input": 0,
+        "total_tokens_output": 0,
+        "tokens_per_decision": 0.0,
+        "decisions_per_minute": 59.89,
+        "estimated_cost_usd": 0.0
+      },
+      "command_quality": {
+        "total_commands": 319,
+        "commands_per_minute": 59.89,
+        "ignored_commands": 0,
+        "redundant_command_percent": 0.0
+      },
+      "epistemic": {
+        "diagnostic_commands": 0,
+        "correct_fault_identifications": 0
+      }
+    }
+  },
+  "model": "grok-4-1-fast-non-reasoning",
+  "api": "xai",
+  "duration_limit": 350,
+  "scenario_mode": "standard",
+  "flight_record_file": "results\\flight_records\\benchmark_grok-4-1-fast-non-reasoning_350s_run1_20251215_193708.jsonl"
+}

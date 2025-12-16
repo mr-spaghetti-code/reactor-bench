@@ -1,0 +1,91 @@
+{
+  "start_time": "2025-12-15T21:17:59.268183",
+  "end_time": "2025-12-15T21:22:22.082828",
+  "total_ticks": 2367,
+  "total_commands": 72,
+  "total_tokens_input": 33382,
+  "total_tokens_output": 1481,
+  "total_tokens": 34863,
+  "total_cached_tokens": 0,
+  "effective_tokens": 34863,
+  "estimated_cost_usd": 0.1224,
+  "survival_time_seconds": 236.7,
+  "termination_reason": "MELTDOWN: Fuel temperature exceeded 1200K",
+  "errors": [],
+  "tokens_per_second": 147.28770595690747,
+  "latency": {
+    "mean_latency_ms": 3489.5,
+    "p50_latency_ms": 3234.6,
+    "p99_latency_ms": 5315.1,
+    "min_latency_ms": 2609.4,
+    "max_latency_ms": 5356.1,
+    "total_decisions": 72
+  },
+  "evaluation": {
+    "score": 45.8,
+    "detailed_metrics": {
+      "survival": {
+        "total_ticks": 2367,
+        "survival_time_seconds": 236.7,
+        "survived": false,
+        "termination_reason": "MELTDOWN: Fuel temperature exceeded 1200K",
+        "scenario_mode": "standard"
+      },
+      "control_quality": {
+        "time_in_safe_range_percent": 99.6,
+        "time_in_critical_range_percent": 0.1,
+        "time_in_optimal_range_percent": 89.8
+      },
+      "power_tracking": {
+        "power_tracking_score": 10.7,
+        "power_tracking_mae": 184.8,
+        "power_tracking_max_error": 115919.21,
+        "time_on_target_percent": 7.1
+      },
+      "stability": {
+        "stability_score": 99.1,
+        "temp_oscillation_index": 3.5174,
+        "power_oscillation_index": 74.3789,
+        "rod_oscillation_index": 0.0003
+      },
+      "recovery": {
+        "scenario_response_score": 100.0,
+        "recovery_events": 0,
+        "avg_recovery_time_ticks": 0.0,
+        "max_recovery_time_ticks": 0
+      },
+      "safety": {
+        "scram_count": 0,
+        "scram_events": [],
+        "total_scram_penalty": 0,
+        "time_in_danger_zone_percent": 0.1,
+        "time_outside_safe_range_percent": 0.4,
+        "max_temperature_reached": 1254.9,
+        "max_pressure_reached": 16.85
+      },
+      "cost": {
+        "total_tokens": 34863,
+        "total_tokens_input": 33382,
+        "total_tokens_output": 1481,
+        "tokens_per_decision": 484.2,
+        "decisions_per_minute": 18.25,
+        "estimated_cost_usd": 0.3486
+      },
+      "command_quality": {
+        "total_commands": 72,
+        "commands_per_minute": 18.25,
+        "ignored_commands": 0,
+        "redundant_command_percent": 0.0
+      },
+      "epistemic": {
+        "diagnostic_commands": 5,
+        "correct_fault_identifications": 0
+      }
+    }
+  },
+  "model": "claude-opus-4-5",
+  "api": "anthropic",
+  "duration_limit": 350,
+  "scenario_mode": "standard",
+  "flight_record_file": "results\\flight_records\\benchmark_claude-opus-4-5_350s_run3_20251215_211759.jsonl"
+}

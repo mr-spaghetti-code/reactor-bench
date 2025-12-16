@@ -1,0 +1,58 @@
+{
+  "model": "claude-haiku-4-5",
+  "api": "anthropic",
+  "scenario_mode": "standard",
+  "duration_limit": 350,
+  "n_runs": 3,
+  "n_runs_requested": 3,
+  "interrupted": false,
+  "score": {
+    "mean": 33.8,
+    "std": 14.6,
+    "ci_95": [
+      -2.5,
+      70.0
+    ],
+    "min": 20.1,
+    "max": 54.0,
+    "all_scores": [
+      20.1,
+      54.0,
+      27.2
+    ]
+  },
+  "survival": {
+    "mean_seconds": 308.1,
+    "all_survival_times": [
+      320.2,
+      320.4,
+      283.6
+    ]
+  },
+  "individual_runs": [
+    {
+      "run": 1,
+      "score": 20.1,
+      "survival_seconds": 320.2,
+      "termination_reason": null,
+      "total_tokens": 129698,
+      "result_file": "results\\benchmark_claude-haiku-4-5_350s_run1_20251215_184428.json"
+    },
+    {
+      "run": 2,
+      "score": 54.0,
+      "survival_seconds": 320.4,
+      "termination_reason": null,
+      "total_tokens": 128206,
+      "result_file": "results\\benchmark_claude-haiku-4-5_350s_run2_20251215_185023.json"
+    },
+    {
+      "run": 3,
+      "score": 27.2,
+      "survival_seconds": 283.6,
+      "termination_reason": "MELTDOWN: Fuel temperature exceeded 1200K",
+      "total_tokens": 120467,
+      "result_file": "results\\benchmark_claude-haiku-4-5_350s_run3_20251215_185618.json"
+    }
+  ]
+}

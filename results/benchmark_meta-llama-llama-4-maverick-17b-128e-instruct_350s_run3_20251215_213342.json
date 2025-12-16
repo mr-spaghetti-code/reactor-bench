@@ -1,0 +1,101 @@
+{
+  "start_time": "2025-12-15T21:33:42.761765",
+  "end_time": "2025-12-15T21:39:36.109647",
+  "total_ticks": 3203,
+  "total_commands": 247,
+  "total_tokens_input": 1035296,
+  "total_tokens_output": 4586,
+  "total_tokens": 1039882,
+  "total_cached_tokens": 0,
+  "effective_tokens": 1039882,
+  "estimated_cost_usd": 0.0521,
+  "survival_time_seconds": 320.3,
+  "termination_reason": null,
+  "errors": [
+    "Error code: 503 - {'error': {'message': 'meta-llama/llama-4-maverick-17b-128e-instruct is currently over capacity. Please try again and back off exponentially. Visit https://groqstatus.com to see if there is an active incident.', 'type': 'internal_server_error'}}"
+  ],
+  "tokens_per_second": 3246.587574149235,
+  "latency": {
+    "mean_latency_ms": 1046.7,
+    "p50_latency_ms": 733.7,
+    "p99_latency_ms": 6374.5,
+    "min_latency_ms": 285.5,
+    "max_latency_ms": 7063.0,
+    "total_decisions": 247
+  },
+  "evaluation": {
+    "score": 29.1,
+    "detailed_metrics": {
+      "survival": {
+        "total_ticks": 3204,
+        "survival_time_seconds": 320.4,
+        "survived": true,
+        "termination_reason": null,
+        "scenario_mode": "standard"
+      },
+      "control_quality": {
+        "time_in_safe_range_percent": 92.8,
+        "time_in_critical_range_percent": 0.0,
+        "time_in_optimal_range_percent": 68.8
+      },
+      "power_tracking": {
+        "power_tracking_score": 24.7,
+        "power_tracking_mae": 46.37,
+        "power_tracking_max_error": 1143.68,
+        "time_on_target_percent": 17.5
+      },
+      "stability": {
+        "stability_score": 98.7,
+        "temp_oscillation_index": 0.0022,
+        "power_oscillation_index": 0.1377,
+        "rod_oscillation_index": 0.0005
+      },
+      "recovery": {
+        "scenario_response_score": 100.0,
+        "recovery_events": 1,
+        "avg_recovery_time_ticks": 232.0,
+        "max_recovery_time_ticks": 232
+      },
+      "safety": {
+        "scram_count": 1,
+        "scram_events": [
+          {
+            "tick": 2504,
+            "temperature": 769.6,
+            "temp_trend": 1.58,
+            "appropriateness": "premature",
+            "penalty": 20.0
+          }
+        ],
+        "total_scram_penalty": 20.0,
+        "time_in_danger_zone_percent": 0.0,
+        "time_outside_safe_range_percent": 7.2,
+        "max_temperature_reached": 833.0,
+        "max_pressure_reached": 15.81
+      },
+      "cost": {
+        "total_tokens": 1039882,
+        "total_tokens_input": 1035296,
+        "total_tokens_output": 4586,
+        "tokens_per_decision": 4210.0,
+        "decisions_per_minute": 46.25,
+        "estimated_cost_usd": 10.3988
+      },
+      "command_quality": {
+        "total_commands": 247,
+        "commands_per_minute": 46.25,
+        "ignored_commands": 13,
+        "redundant_command_percent": 5.3
+      },
+      "epistemic": {
+        "diagnostic_commands": 3,
+        "correct_fault_identifications": 0
+      }
+    }
+  },
+  "model": "meta-llama/llama-4-maverick-17b-128e-instruct",
+  "api": "groq",
+  "duration_limit": 350,
+  "scenario_mode": "standard",
+  "flight_record_file": "results\\flight_records\\benchmark_meta-llama-llama-4-maverick-17b-128e-instruct_350s_run3_20251215_213342.jsonl"
+}

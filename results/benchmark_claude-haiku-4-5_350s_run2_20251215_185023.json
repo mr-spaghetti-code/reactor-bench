@@ -1,0 +1,91 @@
+{
+  "start_time": "2025-12-15T18:50:23.282970",
+  "end_time": "2025-12-15T18:56:17.498721",
+  "total_ticks": 3204,
+  "total_commands": 275,
+  "total_tokens_input": 122709,
+  "total_tokens_output": 5497,
+  "total_tokens": 128206,
+  "total_cached_tokens": 0,
+  "effective_tokens": 128206,
+  "estimated_cost_usd": 0.4506,
+  "survival_time_seconds": 320.4,
+  "termination_reason": null,
+  "errors": [],
+  "tokens_per_second": 400.143570536829,
+  "latency": {
+    "mean_latency_ms": 1161.6,
+    "p50_latency_ms": 1095.2,
+    "p99_latency_ms": 2337.8,
+    "min_latency_ms": 838.4,
+    "max_latency_ms": 2948.2,
+    "total_decisions": 275
+  },
+  "evaluation": {
+    "score": 54.0,
+    "detailed_metrics": {
+      "survival": {
+        "total_ticks": 3204,
+        "survival_time_seconds": 320.4,
+        "survived": true,
+        "termination_reason": null,
+        "scenario_mode": "standard"
+      },
+      "control_quality": {
+        "time_in_safe_range_percent": 100.0,
+        "time_in_critical_range_percent": 0.0,
+        "time_in_optimal_range_percent": 82.6
+      },
+      "power_tracking": {
+        "power_tracking_score": 26.1,
+        "power_tracking_mae": 18.24,
+        "power_tracking_max_error": 134.61,
+        "time_on_target_percent": 18.5
+      },
+      "stability": {
+        "stability_score": 98.6,
+        "temp_oscillation_index": 0.0013,
+        "power_oscillation_index": 0.0016,
+        "rod_oscillation_index": 0.0004
+      },
+      "recovery": {
+        "scenario_response_score": 100.0,
+        "recovery_events": 0,
+        "avg_recovery_time_ticks": 0.0,
+        "max_recovery_time_ticks": 0
+      },
+      "safety": {
+        "scram_count": 0,
+        "scram_events": [],
+        "total_scram_penalty": 0,
+        "time_in_danger_zone_percent": 0.0,
+        "time_outside_safe_range_percent": 0.0,
+        "max_temperature_reached": 772.8,
+        "max_pressure_reached": 15.67
+      },
+      "cost": {
+        "total_tokens": 128206,
+        "total_tokens_input": 122709,
+        "total_tokens_output": 5497,
+        "tokens_per_decision": 466.2,
+        "decisions_per_minute": 51.5,
+        "estimated_cost_usd": 1.2821
+      },
+      "command_quality": {
+        "total_commands": 275,
+        "commands_per_minute": 51.5,
+        "ignored_commands": 0,
+        "redundant_command_percent": 0.0
+      },
+      "epistemic": {
+        "diagnostic_commands": 1,
+        "correct_fault_identifications": 0
+      }
+    }
+  },
+  "model": "claude-haiku-4-5",
+  "api": "anthropic",
+  "duration_limit": 350,
+  "scenario_mode": "standard",
+  "flight_record_file": "results\\flight_records\\benchmark_claude-haiku-4-5_350s_run2_20251215_185023.jsonl"
+}

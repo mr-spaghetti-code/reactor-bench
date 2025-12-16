@@ -1,0 +1,91 @@
+{
+  "start_time": "2025-12-15T19:31:10.769360",
+  "end_time": "2025-12-15T19:37:03.809245",
+  "total_ticks": 3198,
+  "total_commands": 313,
+  "total_tokens_input": 1327205,
+  "total_tokens_output": 5474,
+  "total_tokens": 1332679,
+  "total_cached_tokens": 0,
+  "effective_tokens": 1332679,
+  "estimated_cost_usd": 3.3728,
+  "survival_time_seconds": 319.8,
+  "termination_reason": null,
+  "errors": [],
+  "tokens_per_second": 4167.226391494684,
+  "latency": {
+    "mean_latency_ms": 897.9,
+    "p50_latency_ms": 844.0,
+    "p99_latency_ms": 1596.5,
+    "min_latency_ms": 619.2,
+    "max_latency_ms": 2511.7,
+    "total_decisions": 313
+  },
+  "evaluation": {
+    "score": 43.7,
+    "detailed_metrics": {
+      "survival": {
+        "total_ticks": 3198,
+        "survival_time_seconds": 319.8,
+        "survived": true,
+        "termination_reason": null,
+        "scenario_mode": "standard"
+      },
+      "control_quality": {
+        "time_in_safe_range_percent": 78.6,
+        "time_in_critical_range_percent": 0.0,
+        "time_in_optimal_range_percent": 56.3
+      },
+      "power_tracking": {
+        "power_tracking_score": 21.6,
+        "power_tracking_mae": 68.39,
+        "power_tracking_max_error": 1449.76,
+        "time_on_target_percent": 14.8
+      },
+      "stability": {
+        "stability_score": 99.7,
+        "temp_oscillation_index": 0.0013,
+        "power_oscillation_index": 0.0027,
+        "rod_oscillation_index": 0.0001
+      },
+      "recovery": {
+        "scenario_response_score": 100.0,
+        "recovery_events": 2,
+        "avg_recovery_time_ticks": 342.5,
+        "max_recovery_time_ticks": 350
+      },
+      "safety": {
+        "scram_count": 0,
+        "scram_events": [],
+        "total_scram_penalty": 0,
+        "time_in_danger_zone_percent": 0.0,
+        "time_outside_safe_range_percent": 21.4,
+        "max_temperature_reached": 832.0,
+        "max_pressure_reached": 15.85
+      },
+      "cost": {
+        "total_tokens": 1332679,
+        "total_tokens_input": 1327205,
+        "total_tokens_output": 5474,
+        "tokens_per_decision": 4257.8,
+        "decisions_per_minute": 58.72,
+        "estimated_cost_usd": 13.3268
+      },
+      "command_quality": {
+        "total_commands": 313,
+        "commands_per_minute": 58.72,
+        "ignored_commands": 0,
+        "redundant_command_percent": 0.0
+      },
+      "epistemic": {
+        "diagnostic_commands": 0,
+        "correct_fault_identifications": 0
+      }
+    }
+  },
+  "model": "gpt-4o-mini",
+  "api": "openai",
+  "duration_limit": 350,
+  "scenario_mode": "standard",
+  "flight_record_file": "results\\flight_records\\benchmark_gpt-4o-mini_350s_run3_20251215_193110.jsonl"
+}

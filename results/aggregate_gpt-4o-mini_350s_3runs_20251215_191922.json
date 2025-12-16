@@ -1,0 +1,58 @@
+{
+  "model": "gpt-4o-mini",
+  "api": "openai",
+  "scenario_mode": "standard",
+  "duration_limit": 350,
+  "n_runs": 3,
+  "n_runs_requested": 3,
+  "interrupted": false,
+  "score": {
+    "mean": 49.3,
+    "std": 4.5,
+    "ci_95": [
+      38.2,
+      60.4
+    ],
+    "min": 43.7,
+    "max": 54.6,
+    "all_scores": [
+      54.6,
+      49.6,
+      43.7
+    ]
+  },
+  "survival": {
+    "mean_seconds": 319.9,
+    "all_survival_times": [
+      320.0,
+      319.9,
+      319.8
+    ]
+  },
+  "individual_runs": [
+    {
+      "run": 1,
+      "score": 54.6,
+      "survival_seconds": 320.0,
+      "termination_reason": null,
+      "total_tokens": 1326688,
+      "result_file": "results\\benchmark_gpt-4o-mini_350s_run1_20251215_191922.json"
+    },
+    {
+      "run": 2,
+      "score": 49.6,
+      "survival_seconds": 319.9,
+      "termination_reason": null,
+      "total_tokens": 1355215,
+      "result_file": "results\\benchmark_gpt-4o-mini_350s_run2_20251215_192516.json"
+    },
+    {
+      "run": 3,
+      "score": 43.7,
+      "survival_seconds": 319.8,
+      "termination_reason": null,
+      "total_tokens": 1332679,
+      "result_file": "results\\benchmark_gpt-4o-mini_350s_run3_20251215_193110.json"
+    }
+  ]
+}

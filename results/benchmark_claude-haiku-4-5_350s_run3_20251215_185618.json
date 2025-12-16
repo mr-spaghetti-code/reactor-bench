@@ -1,0 +1,99 @@
+{
+  "start_time": "2025-12-15T18:56:18.268891",
+  "end_time": "2025-12-15T19:01:32.869022",
+  "total_ticks": 2836,
+  "total_commands": 245,
+  "total_tokens_input": 116045,
+  "total_tokens_output": 4422,
+  "total_tokens": 120467,
+  "total_cached_tokens": 0,
+  "effective_tokens": 120467,
+  "estimated_cost_usd": 0.4145,
+  "survival_time_seconds": 283.6,
+  "termination_reason": "MELTDOWN: Fuel temperature exceeded 1200K",
+  "errors": [],
+  "tokens_per_second": 424.7778561354019,
+  "latency": {
+    "mean_latency_ms": 1142.9,
+    "p50_latency_ms": 1037.7,
+    "p99_latency_ms": 2381.7,
+    "min_latency_ms": 779.6,
+    "max_latency_ms": 2684.7,
+    "total_decisions": 245
+  },
+  "evaluation": {
+    "score": 27.2,
+    "detailed_metrics": {
+      "survival": {
+        "total_ticks": 2836,
+        "survival_time_seconds": 283.6,
+        "survived": false,
+        "termination_reason": "MELTDOWN: Fuel temperature exceeded 1200K",
+        "scenario_mode": "standard"
+      },
+      "control_quality": {
+        "time_in_safe_range_percent": 98.4,
+        "time_in_critical_range_percent": 0.1,
+        "time_in_optimal_range_percent": 93.9
+      },
+      "power_tracking": {
+        "power_tracking_score": 20.5,
+        "power_tracking_mae": 120.29,
+        "power_tracking_max_error": 88156.87,
+        "time_on_target_percent": 13.7
+      },
+      "stability": {
+        "stability_score": 99.2,
+        "temp_oscillation_index": 2.0381,
+        "power_oscillation_index": 34.959,
+        "rod_oscillation_index": 0.001
+      },
+      "recovery": {
+        "scenario_response_score": 100.0,
+        "recovery_events": 0,
+        "avg_recovery_time_ticks": 0.0,
+        "max_recovery_time_ticks": 0
+      },
+      "safety": {
+        "scram_count": 1,
+        "scram_events": [
+          {
+            "tick": 215,
+            "temperature": 704.2,
+            "temp_trend": 0.05,
+            "appropriateness": "premature",
+            "penalty": 20.0
+          }
+        ],
+        "total_scram_penalty": 20.0,
+        "time_in_danger_zone_percent": 0.1,
+        "time_outside_safe_range_percent": 1.6,
+        "max_temperature_reached": 1229.0,
+        "max_pressure_reached": 16.82
+      },
+      "cost": {
+        "total_tokens": 120467,
+        "total_tokens_input": 116045,
+        "total_tokens_output": 4422,
+        "tokens_per_decision": 491.7,
+        "decisions_per_minute": 51.83,
+        "estimated_cost_usd": 1.2047
+      },
+      "command_quality": {
+        "total_commands": 245,
+        "commands_per_minute": 51.83,
+        "ignored_commands": 11,
+        "redundant_command_percent": 4.5
+      },
+      "epistemic": {
+        "diagnostic_commands": 0,
+        "correct_fault_identifications": 0
+      }
+    }
+  },
+  "model": "claude-haiku-4-5",
+  "api": "anthropic",
+  "duration_limit": 350,
+  "scenario_mode": "standard",
+  "flight_record_file": "results\\flight_records\\benchmark_claude-haiku-4-5_350s_run3_20251215_185618.jsonl"
+}

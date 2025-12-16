@@ -1,0 +1,91 @@
+{
+  "start_time": "2025-12-15T18:01:12.312066",
+  "end_time": "2025-12-15T18:07:05.351189",
+  "total_ticks": 3197,
+  "total_commands": 327,
+  "total_tokens_input": 1389598,
+  "total_tokens_output": 5162,
+  "total_tokens": 1394760,
+  "total_cached_tokens": 0,
+  "effective_tokens": 1394760,
+  "estimated_cost_usd": 0.0699,
+  "survival_time_seconds": 319.7,
+  "termination_reason": null,
+  "errors": [],
+  "tokens_per_second": 4362.71504535502,
+  "latency": {
+    "mean_latency_ms": 234.7,
+    "p50_latency_ms": 204.8,
+    "p99_latency_ms": 756.1,
+    "min_latency_ms": 158.1,
+    "max_latency_ms": 1221.1,
+    "total_decisions": 327
+  },
+  "evaluation": {
+    "score": 69.2,
+    "detailed_metrics": {
+      "survival": {
+        "total_ticks": 3197,
+        "survival_time_seconds": 319.7,
+        "survived": true,
+        "termination_reason": null,
+        "scenario_mode": "standard"
+      },
+      "control_quality": {
+        "time_in_safe_range_percent": 100.0,
+        "time_in_critical_range_percent": 0.0,
+        "time_in_optimal_range_percent": 82.9
+      },
+      "power_tracking": {
+        "power_tracking_score": 42.0,
+        "power_tracking_mae": 12.05,
+        "power_tracking_max_error": 102.98,
+        "time_on_target_percent": 29.7
+      },
+      "stability": {
+        "stability_score": 98.6,
+        "temp_oscillation_index": 0.0013,
+        "power_oscillation_index": 0.0008,
+        "rod_oscillation_index": 0.0002
+      },
+      "recovery": {
+        "scenario_response_score": 100.0,
+        "recovery_events": 0,
+        "avg_recovery_time_ticks": 0.0,
+        "max_recovery_time_ticks": 0
+      },
+      "safety": {
+        "scram_count": 0,
+        "scram_events": [],
+        "total_scram_penalty": 0,
+        "time_in_danger_zone_percent": 0.0,
+        "time_outside_safe_range_percent": 0.0,
+        "max_temperature_reached": 765.2,
+        "max_pressure_reached": 15.65
+      },
+      "cost": {
+        "total_tokens": 1394760,
+        "total_tokens_input": 1389598,
+        "total_tokens_output": 5162,
+        "tokens_per_decision": 4265.3,
+        "decisions_per_minute": 61.37,
+        "estimated_cost_usd": 13.9476
+      },
+      "command_quality": {
+        "total_commands": 327,
+        "commands_per_minute": 61.37,
+        "ignored_commands": 0,
+        "redundant_command_percent": 0.0
+      },
+      "epistemic": {
+        "diagnostic_commands": 1,
+        "correct_fault_identifications": 0
+      }
+    }
+  },
+  "model": "moonshotai/kimi-k2-instruct-0905",
+  "api": "groq",
+  "duration_limit": 350,
+  "scenario_mode": "standard",
+  "flight_record_file": "results\\flight_records\\benchmark_moonshotai-kimi-k2-instruct-0905_350s_run1_20251215_180112.jsonl"
+}

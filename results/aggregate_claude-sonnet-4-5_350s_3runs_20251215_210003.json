@@ -1,0 +1,58 @@
+{
+  "model": "claude-sonnet-4-5",
+  "api": "anthropic",
+  "scenario_mode": "standard",
+  "duration_limit": 350,
+  "n_runs": 3,
+  "n_runs_requested": 3,
+  "interrupted": false,
+  "score": {
+    "mean": 14.1,
+    "std": 0.9,
+    "ci_95": [
+      11.8,
+      16.5
+    ],
+    "min": 13.0,
+    "max": 15.3,
+    "all_scores": [
+      14.1,
+      13.0,
+      15.3
+    ]
+  },
+  "survival": {
+    "mean_seconds": 175.5,
+    "all_survival_times": [
+      280.6,
+      64.3,
+      181.7
+    ]
+  },
+  "individual_runs": [
+    {
+      "run": 1,
+      "score": 14.1,
+      "survival_seconds": 280.6,
+      "termination_reason": "MELTDOWN: Fuel temperature exceeded 1200K",
+      "total_tokens": 50073,
+      "result_file": "results\\benchmark_claude-sonnet-4-5_350s_run1_20251215_210003.json"
+    },
+    {
+      "run": 2,
+      "score": 13.0,
+      "survival_seconds": 64.3,
+      "termination_reason": "MELTDOWN: Fuel temperature exceeded 1200K",
+      "total_tokens": 10075,
+      "result_file": "results\\benchmark_claude-sonnet-4-5_350s_run2_20251215_210518.json"
+    },
+    {
+      "run": 3,
+      "score": 15.3,
+      "survival_seconds": 181.7,
+      "termination_reason": "MELTDOWN: Fuel temperature exceeded 1200K",
+      "total_tokens": 30837,
+      "result_file": "results\\benchmark_claude-sonnet-4-5_350s_run3_20251215_210635.json"
+    }
+  ]
+}

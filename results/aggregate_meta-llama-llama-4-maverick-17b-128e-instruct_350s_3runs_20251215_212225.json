@@ -1,0 +1,58 @@
+{
+  "model": "meta-llama/llama-4-maverick-17b-128e-instruct",
+  "api": "groq",
+  "scenario_mode": "standard",
+  "duration_limit": 350,
+  "n_runs": 3,
+  "n_runs_requested": 3,
+  "interrupted": false,
+  "score": {
+    "mean": 30.4,
+    "std": 16.5,
+    "ci_95": [
+      -10.6,
+      71.5
+    ],
+    "min": 10.9,
+    "max": 51.3,
+    "all_scores": [
+      51.3,
+      10.9,
+      29.1
+    ]
+  },
+  "survival": {
+    "mean_seconds": 310.3,
+    "all_survival_times": [
+      289.8,
+      320.9,
+      320.3
+    ]
+  },
+  "individual_runs": [
+    {
+      "run": 1,
+      "score": 51.3,
+      "survival_seconds": 289.8,
+      "termination_reason": "MELTDOWN: Fuel temperature exceeded 1200K",
+      "total_tokens": 745742,
+      "result_file": "results\\benchmark_meta-llama-llama-4-maverick-17b-128e-instruct_350s_run1_20251215_212225.json"
+    },
+    {
+      "run": 2,
+      "score": 10.9,
+      "survival_seconds": 320.9,
+      "termination_reason": null,
+      "total_tokens": 979558,
+      "result_file": "results\\benchmark_meta-llama-llama-4-maverick-17b-128e-instruct_350s_run2_20251215_212748.json"
+    },
+    {
+      "run": 3,
+      "score": 29.1,
+      "survival_seconds": 320.3,
+      "termination_reason": null,
+      "total_tokens": 1039882,
+      "result_file": "results\\benchmark_meta-llama-llama-4-maverick-17b-128e-instruct_350s_run3_20251215_213342.json"
+    }
+  ]
+}

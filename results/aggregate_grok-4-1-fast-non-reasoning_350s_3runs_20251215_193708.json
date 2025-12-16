@@ -1,0 +1,58 @@
+{
+  "model": "grok-4-1-fast-non-reasoning",
+  "api": "xai",
+  "scenario_mode": "standard",
+  "duration_limit": 350,
+  "n_runs": 3,
+  "n_runs_requested": 3,
+  "interrupted": false,
+  "score": {
+    "mean": 28.1,
+    "std": 22.4,
+    "ci_95": [
+      -27.4,
+      83.7
+    ],
+    "min": 9.7,
+    "max": 59.6,
+    "all_scores": [
+      9.7,
+      59.6,
+      15.1
+    ]
+  },
+  "survival": {
+    "mean_seconds": 320.2,
+    "all_survival_times": [
+      319.5,
+      320.2,
+      320.9
+    ]
+  },
+  "individual_runs": [
+    {
+      "run": 1,
+      "score": 9.7,
+      "survival_seconds": 319.5,
+      "termination_reason": null,
+      "total_tokens": 0,
+      "result_file": "results\\benchmark_grok-4-1-fast-non-reasoning_350s_run1_20251215_193708.json"
+    },
+    {
+      "run": 2,
+      "score": 59.6,
+      "survival_seconds": 320.2,
+      "termination_reason": null,
+      "total_tokens": 0,
+      "result_file": "results\\benchmark_grok-4-1-fast-non-reasoning_350s_run2_20251215_194302.json"
+    },
+    {
+      "run": 3,
+      "score": 15.1,
+      "survival_seconds": 320.9,
+      "termination_reason": null,
+      "total_tokens": 0,
+      "result_file": "results\\benchmark_grok-4-1-fast-non-reasoning_350s_run3_20251215_194855.json"
+    }
+  ]
+}
